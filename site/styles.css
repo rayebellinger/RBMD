@@ -169,6 +169,8 @@ p { margin: 0 0 1.1rem; }
 .site-footer { padding: 2.2rem 0; border-top: 1px solid var(--ink-line); font: 400 .78rem/1.6 var(--mono); letter-spacing: .06em; color: var(--muted-light); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .footer-inner p { margin: 0; }
+.footer-inner a { color: var(--amber); text-decoration: none; }
+.footer-inner a:hover { text-decoration: underline; }
 
 /* ---------- Reveal ---------- */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
