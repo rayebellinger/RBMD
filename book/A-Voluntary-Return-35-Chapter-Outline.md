@@ -1,6 +1,6 @@
-# What She Actually Said
+# A Voluntary Return
 
-*Working title, previously "She Left Willingly"*
+*Earlier working titles: "She Left Willingly," "What She Actually Said"*
 
 A 35-chapter spy thriller set in London and on the Essex coast in 2026. The first shot comes in Chapter 3, the hand-to-hand fight comes in Chapter 10, and the story ends with a hostage exchange at a ferry terminal. Retired service interpreter Daniel Vale starts out trying to find his daughter. By the end, he also has to answer for the two-second lie that made his mother disappear.
 
@@ -23,7 +23,7 @@ In the mid-1990s, Penrose's unit quietly sent Russian defectors back to Moscow i
 
 Miriam had signed many of those orders. In 1996 she decided to expose the program. A foreign officer who spoke no Russian agreed to take her and her evidence abroad to a parliamentary committee. Penrose insisted her departure follow the same statement procedure as the transfers, and he chose the interpreter: Daniel. The interview room was lit so Miriam couldn't see into the booth, and she didn't know her son was there.
 
-She said, in Russian, *"Tell my son I left willingly."* Daniel told the escort, in English, *"Tell my son I had no choice."* The escort took that as a statement made under duress and walked away. Penrose understood every word and said nothing. Three weeks later, Miriam was "dead."
+She said, in Russian, *"Tell my son I left willingly"* (*Скажите моему сыну, что я ушла добровольно*). The word for "willingly," *добровольно*, is the same word the ledger uses for "voluntary." Daniel told the escort, in English, *"Tell my son I had no choice."* The escort took that as a statement made under duress and walked away. Penrose understood every word and said nothing. Three weeks later, Miriam was "dead."
 
 ---
 
@@ -39,7 +39,7 @@ She said, in Russian, *"Tell my son I left willingly."* Daniel told the escort, 
 
 5. **The Man at the Funeral.** Daniel takes the photograph to Penrose, who studies it with what looks like real grief. Then Penrose asks whether Ellie took anything from the studio. Daniel has never told him where she disappeared.
 
-6. **Ellie's Last Cut.** Ellie's producer shows Daniel an unfinished segment. Ellie had recorded Eva Sorel, who says British intelligence secretly sent defectors back to Moscow and logged them as voluntary returns. The producer admits Ellie kept one witness's name out of the cut, to protect the witness's son.
+6. **Ellie's Last Cut.** Ellie's producer shows Daniel an unfinished segment. Ellie had recorded Eva Sorel, who says British intelligence secretly sent defectors back to Moscow and logged each one as "a voluntary return." Ellie used the phrase as the segment's title. The producer admits Ellie kept one witness's name out of the cut, to protect the witness's son.
 
 7. **The Second Voice.** Daniel listens to the full original tape. The interviewer is Penrose. A voice farther from the microphone belongs to the escort, the foreign officer who was supposed to take Miriam to safety and who didn't speak Russian. Everything he knew about her statement came through Daniel. When he heard "no choice," he walked away. On the tape, Penrose doesn't correct the translation. Daniel realizes his godfather heard the lie and let it stand.
 

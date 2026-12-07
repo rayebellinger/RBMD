@@ -1,4 +1,6 @@
-# Revision Memo: *She Left Willingly* (working title)
+# Revision Memo: *A Voluntary Return* (originally *She Left Willingly*)
+
+> **Update:** The author chose the title *A Voluntary Return*. The title recommendation in §4 is superseded. See `Cover-and-Title-Notes.md`.
 
 This memo turns the review notes into specific fixes. Where you hadn't made a choice, I've made one so the plot holds together. Each one is a suggestion, and you can swap it out. Chapter numbers refer to your 35-chapter outline.
 
