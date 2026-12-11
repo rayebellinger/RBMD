@@ -64,14 +64,15 @@ All the copy fixes below are already applied in **v10**, in both the print and K
 2. **First person in Chapters 12 to 14.** Several lines were turned into general statements (listed in the side note). Two of them carried the "everybody's problem" message best: "I have said at least four of these sentences myself" and "I have been the surgeon." **My recommendation: restore those two if they're true for you, and leave the rest general.**
 3. **"From the Doctor's Side of the Desk."** Ch 1's box was removed, but Ch 3 and Ch 15 keep theirs. Two boxes is fine. Just confirm the Ch 3 and Ch 15 lines are true to your experience.
 
-## 3. Facts to verify before print (not applied)
+## 3. Fact checks (checked December 11, 2026; fixes in v10.1)
 
-- **AAMC debt, $230,000** (Ch 4 and the Notes). The recent AAMC median for indebted graduates is closer to $200,000–$205,000. Confirm the source year or change it to "over $200,000."
-- **Dermatology, "fifty-nine in 2017"** (Appendix A and the Notes). The Tan paper (JAMA Dermatology 2019) may say 2018. Check it.
-- **AdvaMed "relaunched its code in 2003"** (Appendix A and the Notes). The Code was first adopted in 2003, so "adopted" is safer. Also confirm the "effective June 1, 2022" date for the current Code.
-- **FTC, Cencora/EyeSouth, December 9, 2026.** Confirm the date, parties and status against the FTC release the week you upload.
-- **Unsourced in the Notes.** "Fell about a third from 2001 to 2026" and "around four million cataract operations a year" have no Notes entry. Add the AMA analysis and a volume source, or soften to "by one estimate."
-- **"(peer-reviewed counts)" and "(Heider 2026)"** in the Notes read like placeholders. Give the authors, journal and year.
+- **AAMC debt, $230,000: confirmed.** The AAMC Class of 2026 fact card gives a median of $229,000 for indebted graduates. The Notes now cite that card.
+- **Dermatology, 59 in 2017: confirmed.** Tan and colleagues, JAMA Dermatology 2019: 5 in 2012 rising to 59 in 2017. No change.
+- **AdvaMed: corrected.** The Code dates to 1993 and was strengthened in 2003, which "relaunched" didn't make clear. The current Code took effect November 1, 2025, not 2022. Appendix A now reads "strengthened its code of ethics in 2003" and "the current version, revised in 2025." The Notes say the same.
+- **FTC, Cencora/EyeSouth: confirmed.** The FTC accepted a proposed consent order on December 9, 2026. It is open for public comment, not final, which is what the book says. Recheck the week you upload.
+- **Medicare pay fell about a third, 2001 to 2026: confirmed.** The AMA's January 2026 chart says 33 percent, adjusted for practice-cost inflation. That source is now in the Notes.
+- **About four million cataract operations a year: supported.** This is the commonly cited all-payer estimate. It is now in the Notes.
+- **Still open:** "(peer-reviewed counts)" and "(Heider 2026)" in the Notes need the authors, journal and year.
 
 ## 4. Optional humor and pacing (not applied)
 
@@ -85,13 +86,13 @@ All the copy fixes below are already applied in **v10**, in both the print and K
 
 - **Print PDF page size.** The v9 KDP PDF is 432 x 649.16 pt, which is 6 x 9.016 in, not 6 x 9. It was exported from LibreOffice. Export the v10 PDF from **Word**: File > Save As > PDF, with "Best for printing." Then confirm in Acrobat or Preview that it is 6.00 x 9.00 in before uploading. The Comfort Trap PDF came out exactly 6 x 9 this way.
 - **Contents.** In Word, click the table of contents and press F9 (update entire table) before exporting, because a few page numbers may shift.
-- **Kindle.** v10_Kindle has the same fixes. Regenerate the epub from it; the v9 epub is stale.
+- **Kindle.** v10.1 Kindle has the same fixes. Regenerate the epub from it; the v9 epub is stale.
 - **Spacing.** Two spaces after periods are fixed in both files (they had come back in about 1,800 places). If another editor works on the file, run a Find and Replace of two spaces with one space before the final export.
 
 ## Lock checklist
 
 - [x] Decide on Appendix C, the two first-person lines, and the doctor's-side boxes (keep all as is)
-- [ ] Clear the six fact checks
+- [x] Fact checks (all but the two Notes citations)
 - [ ] Update the Contents (F9), export the PDF from Word, and confirm 6.00 x 9.00 in
-- [ ] Regenerate the epub from v10_Kindle
+- [ ] Regenerate the epub from v10.1 Kindle
 - [ ] Rename the files v10 (locked) and put them in the KDP Upload Kit
