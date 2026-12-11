@@ -89,20 +89,14 @@ For what remains, three techniques the book already uses well:
 
 **Your own stories.** Ch 1 says "I will not tell war stories." That withholds the book's best material. You sat on the buyer's side of the desk for thirty-three years in cardiology. Four to six short, anonymized, first-person stories of reps who got it wrong (and right) with you, told with the same affection as the rest, would do more for both humor and credibility than any statistic. The single cardiology story in Ch 14 is one of the strongest passages in Part Two because it is yours. The concern in Ch 1 ("most would be unfair to people doing a legal and customary job at the time") is handled by making them composites and making the joke about the situation, which the book already does everywhere else.
 
-### 3.4 The non-science reader
+### 3.4 The non-science reader (revised after Raye's note: the audience is eye device reps)
 
-The audience may have a degree in communications, business or history. Two issues.
+The audience is eye device reps. Ophthalmology is therefore the home field, not a limitation, and the suggestions in the first draft of this memo to broaden the book to other specialties are withdrawn.
 
-**Eye jargon used without definition.** OCT, phaco, biometer, axial length, red reflex, capsule, zonule, post-refractive, multifocal, diopter, femtosecond laser, docking, patient interface, endothelial cells and IOL all appear, often in a joke. A reader who doesn't know what a phaco machine costs doesn't get "a suit that costs more than a used phaco machine." Fixes:
-
-- Define on first use, in a clause: "an OCT, the scanner that photographs the layers of the retina."
-- Add a one-page "Eye Talk for Everyone Else" glossary of about fifteen terms. It is also good audio material ("If you sell hips, here is what the eye people are talking about").
-
-**The ophthalmology lock-in.** The title and subtitle promise medical device sales in general. The text is almost entirely eye care, written by a cardiologist, which you explain well in the Part One and Part Two introductions. An orthopedic, spine or cardiology rep browsing the book may still assume it is not for them. Options:
-
-- Say it on the back cover and in the first page of Chapter 1: the eye clinic is the example; the lessons are for every specialty.
-- Add an occasional one-line "In your specialty" translation at the end of a chapter ("If you sell stents, the scrub sink is the cath lab control room").
-- Bring cardiology in more. "Cardiology will turn up as a second example, because I cannot help it" is a promise the book barely keeps.
+- **Eye terms** (OCT, phaco, biometer, axial length, IOL) are the reader's daily vocabulary within a few months on the job. A glossary is optional. A short one would still help brand-new reps.
+- **The real gap is science and money, not eye words.** A rep with a degree in communications or business will need the plain explanations of absolute versus relative risk, number needed to treat, surrogate endpoints, randomized versus registry, payback, contribution margin and net present value. The book already explains these well (Ch 14 and Ch 18); keep those passages whole.
+- **The subtitle** says "Medical Device Sales." Consider saying eye care on the cover so the right buyer finds it, for example *A Physician's Insider Guide to Selling in Eye Care*, or a cover line: "For ophthalmic device reps."
+- **No longer needed:** the "In your specialty" lines and the extra cardiology are no longer needed. Your cardiology background still earns its place in the author bio and the Ch 14 story.
 
 ### 3.5 Make "how to speak to doctors" findable
 
@@ -374,13 +368,75 @@ I can't independently confirm the items dated after mid-2026: the Cencora/EyeSou
 ## 7. Priority list for v6
 
 1. Decide the format: pocket book (cut to about 30,000 words) or trade paperback. Update the concept doc either way.
-2. Move "Five Minutes" to Chapter 1 and compress Part One (Ch 1 to 5) plus Ch 15 into one "How the Doctor Got Here" chapter.
+2. Move "Five Minutes" to Chapter 1, write a short new Introduction carrying the joke, and move Ch 1 to 4 and the Ch 15 history to an appendix (Section 8).
 3. Fold Ch 9 and Ch 10 into Ch 17 and Ch 16.
 4. Add four to six of your own composite stories from the cardiology buyer's side.
-5. Add the Phrasebook, "The Twenty Mistakes We All Make," and an "Eye Talk for Everyone Else" glossary.
+5. Add the Phrasebook and "The Twenty Mistakes We All Make." A short glossary for brand-new reps is optional.
 6. Punch-up pass on the explanatory sections: callbacks, translations, deadpan closers. Target one laugh every page or two.
 7. Trim the templates: cut the "This chapter is about" openers, shorten the boxes, merge "See It Coming" into the Orders where they overlap.
 8. Fact-check Chapters 16 to 19 and close the two [VERIFY] items.
 9. Rewrite the Notes for readers and remove all internal process language.
 10. Line edits listed in Section 5: Ch 1 "doctor who makes more money," Ch 2 meta sentence, Ch 14 meals, Ch 15 hyphens and box, Ch 16 Chapter 19 reference, Ch 20 Kyle, Ch 21 callback, ownership wording in Ch 9 versus Ch 15.
 11. Fill in the front-matter placeholders (ISBN, copyright, AI disclosure).
+
+---
+
+## 8. Addendum: moving the slow start to an appendix
+
+Raye agreed the start is slow and asked about an appendix. Yes: I recommend it, with three conditions.
+
+### What goes to the appendix
+
+**Appendix A, "The Back Story: How the Doctor Got Here,"** about 5,000 to 6,000 words, trimmed from:
+
+- Ch 1, golf clubs to badges (the rules and why doctors are wary of reps)
+- Ch 2, the owner deciding whether to sell
+- Ch 3, the squeezed middle generation
+- Ch 4, the millennial doctor
+- Ch 15's history sections: the 1990s crash, the 2012 return, platforms and resales, the distributors, and the laws
+
+It is good, researched material. In an appendix it stops blocking the reader and still serves the rep who later wants to understand why the doctor across the desk is wary, tired or about to sell. For the audiobook, it becomes a bonus chapter at the end.
+
+### Three things that must stay in the main book
+
+1. **The joke and your introduction.** "The physician will put your life in his or her hands…" and your bio currently sit in the Part One introduction. If Part One leaves, they need a new short Introduction of about 600 words in front of the scrub sink. Ch 17 says "You heard the joke at the start of this book," so the joke must still come first.
+2. **The three generations scene (Ch 5).** A rep meets the Older Doctor, the Squeezed Doctor and the Millennial Doctor every week. That is practical, not history. Keep the lounge scene and the "how to tell them apart" advice as a main-text chapter, cut to about 1,000 words, and place it after the five-minutes and medical-school chapters.
+3. **What changes after a buyout (Ch 15).** "The Doctors You Meet After the Deal" (the Partner, the Rolled-In Surgeon, the Independent Next Door, the Person at the Other Desk) and the EBITDA paragraph are selling advice. Move them into Ch 11, Four Kinds of Practice, as a fifth kind: the investor-owned practice.
+
+### Cross-references to fix when Part One moves
+
+The main text points back to Part One in these places:
+
+- Ch 9: "Part One mentioned a ledger of downtime and repairs." Cut the sentence.
+- Ch 10: "In Part One I called it image debt." Image debt must now be defined in Ch 10 itself. It is a good term; give it its first, full explanation here.
+- Ch 10: the Quiet Stretcher and Twenty-Year Machine ("from Part One"). Cut, as recommended in 3.7.
+- Ch 14: "the code and reporting rules from Chapter 1." Change to "the industry code and the federal reporting rules," and add one sentence on the Sunshine Act.
+- Ch 15 (now Ch 11 and the appendix): "As I noted in Part One." Cut.
+- Ch 16: "Part One explained that the surgeon who owns part of a surgery center is both the user and the payer." State it directly.
+- Ch 17: "You heard the joke at the start of this book." Keep, since the joke moves to the new Introduction.
+- Ch 18: "Part One explained where the gap came from." Replace with one sentence: most doctors never had a business course.
+
+### Effect on length
+
+An appendix fixes the slow start but not the length. With Part One and the Ch 15 history in the appendix, the main text is about 33,000 words before the other trims in Section 4. With those trims it is about 25,000, plus a 5,000 to 6,000-word appendix, which fits a pocket book of roughly 140 to 150 pages.
+
+### Suggested running order
+
+1. Introduction (the joke, who I am, why eye care, about 600 words)
+2. Congratulations, You Have Five Minutes
+3. Medical School Did Not Teach Me Everything
+4. Leave Your Ego in the Parking Lot
+5. Three Generations, One Sales Call (cut down)
+6. Don't Sell Me a Device. Solve Me a Problem.
+7. Show Me the Science, Not the PowerPoint
+8. Your Competitor Was Here Yesterday
+9. Never Confuse Politeness with Interest
+10. The Art of Knowing When to Shut Up
+11. Four Kinds of Practice (plus the investor-owned practice)
+12. My Staff Can Kill Your Sale
+13. Who Is Going to Pay for This Thing? (plus the Ch 10 doctor types)
+14. Why Doctors Hate Spending Money (plus the Builder and the Maybe)
+15. From Clueless to Clueful
+16. You Sold It to Me. Now Where Are You?
+
+Appendix A, The Back Story. Appendix B, The Phrasebook and the Twenty Mistakes. Notes.
