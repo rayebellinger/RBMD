@@ -1,0 +1,26 @@
+# Netlify config for the R.L. Bellinger fiction site.
+# Static site: no build step; the publish folder is /site.
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Send www to the main domain.
+# Active once rlbellinger.com is attached to the site in Netlify.
+[[redirects]]
+  from = "https://www.rlbellinger.com/*"
+  to = "https://rlbellinger.com/:splat"
+  status = 301
+  force = true
