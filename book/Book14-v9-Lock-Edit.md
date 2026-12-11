@@ -55,7 +55,10 @@ All the copy fixes below are already applied in **v10**, in both the print and K
 - **DeJong meal.** Now reads "averaging under twenty dollars," because the study reports a mean.
 - **FDA Part 820.** Now reads "Quality Management System Regulation (21 CFR Part 820, in effect since February 2, 2026)."
 
-## 2. Your decisions (not applied)
+## 2. Your decisions
+
+**Decided December 11, 2026: keep all three as they stand in v10.** Appendix C stays "The Twenty Mistakes Every Rep Makes", Chapters 12 to 14 stay in general voice, and the Ch 3 and Ch 15 boxes stay.
+
 
 1. **Appendix C title.** v9 went back to "The Twenty Mistakes Every Rep Makes." Your brief was that this is everybody's problem, and "The Twenty Mistakes We All Make" says that. The intro line already says "mine included," and the closing line ("I watched every one of them from the chair across the desk") supports it. **My recommendation: "We All Make."**
 2. **First person in Chapters 12 to 14.** Several lines were turned into general statements (listed in the side note). Two of them carried the "everybody's problem" message best: "I have said at least four of these sentences myself" and "I have been the surgeon." **My recommendation: restore those two if they're true for you, and leave the rest general.**
@@ -87,7 +90,7 @@ All the copy fixes below are already applied in **v10**, in both the print and K
 
 ## Lock checklist
 
-- [ ] Decide on Appendix C, the two first-person lines, and the doctor's-side boxes
+- [x] Decide on Appendix C, the two first-person lines, and the doctor's-side boxes (keep all as is)
 - [ ] Clear the six fact checks
 - [ ] Update the Contents (F9), export the PDF from Word, and confirm 6.00 x 9.00 in
 - [ ] Regenerate the epub from v10_Kindle
