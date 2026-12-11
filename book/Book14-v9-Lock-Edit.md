@@ -8,7 +8,7 @@ Raye Bellinger, MD. Review of the Dropbox v9 of December 10, 2026. Written Decem
 v9 is close to locked. The compliance tightening and the femtosecond paragraph are the best changes since v6, so keep them. What's left is three kinds of work:
 - small continuity and grammar fixes
 - a handful of fact checks only you can sign off
-- two style decisions
+- three decisions that are yours to make
 
 All the copy fixes below are already applied in **v10**, in both the print and Kindle files, with no highlighting and single spaces after periods. Nothing else in the text changed: 37 paragraphs in each file. Your two decisions and the fact checks are **not** applied.
 
