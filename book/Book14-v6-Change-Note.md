@@ -15,7 +15,7 @@ The file is built on the *Comfort Trap* paperback template (its styles, footer a
 - **Evidence boxes** are bordered paragraphs, like the Trap's Work Order boxes, instead of shaded tables. The lead-ins ("What the evidence says:") are bold.
 - **Numbered lists and notes** follow the Trap's hanging-indent and small-type source styles.
 - **Cross-references** are spelled out in the Trap manner ("Chapter Twelve").
-- **Front matter, modeled on the Trap:** title page, copyright page, "Also by Raye Bellinger, MD" (the Trap list plus *The Comfort Trap*), then a one-page Contents with dot leaders and live page references.
+- **Front matter, modeled on the Trap:** title page (with the cover line "(Or at Least Thinks They Do)"), copyright page, "Also by Raye Bellinger, MD" (the Trap list plus *The Comfort Trap*), then a one-page Contents with dot leaders and live page references.
 - **Back matter:** Appendices A–C, Notes and Sources, and a new About the Author. It reuses the Trap bio, with one added line about sitting across the desk from reps.
 - **Contents page numbers** are fields. They were checked against a LibreOffice render. Word on a machine with Georgia may shift a page or two, so select all and press F9 in Word before export.
 
