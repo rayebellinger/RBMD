@@ -1,8 +1,23 @@
 # Book 14 v6: Change Note
 
-**File:** How-to-Sell-to-Someone-Who-Knows-Everything_Full-Draft_v6_2026-12-11.docx
+**File:** How-to-Sell-to-Someone-Who-Knows-Everything_Full-Draft_v6_6x9_2026-12-11.docx
 **Built from:** Full Draft v5 (2026-12-10), following the v5 Edit and Critique memo.
-**Length:** about 29,000 words of main text plus about 5,000 in the appendices, down from about 46,000. It renders at about 150 pages at v5's page size, so the main text is now pocket-book length.
+**Length:** about 29,000 words of main text plus about 5,000 in the appendices, down from about 46,000. In the Trap 6x9 layout it runs 4 front-matter pages plus 159 numbered pages.
+
+## Format: 6x9, same as the Trap books
+
+The file is built on the *Comfort Trap* paperback template (its styles, footer and page setup), so the interior matches the Trap books:
+
+- **Page:** 6x9, 0.75" margins, 0.35" gutter, mirrored margins. Page numbers centered in the footer, starting at 1 on the Introduction. No number on the front matter.
+- **Type:** Georgia 11 pt, justified, 1.25 line spacing. Paragraphs indent 0.25", except the first one after a heading.
+- **Openers:** Introduction, chapters and appendices start a new page with the Trap's two-line heading: "Chapter One", then the title. Parts get their own page (Part Title and Part Subtitle styles), with the part's one-line teaser in italics below.
+- **Section heads** use the Trap's centered bold Heading 2.
+- **Evidence boxes** are bordered paragraphs, like the Trap's Work Order boxes, instead of shaded tables. The lead-ins ("What the evidence says:") are bold.
+- **Numbered lists and notes** follow the Trap's hanging-indent and small-type source styles.
+- **Cross-references** are spelled out in the Trap manner ("Chapter Twelve").
+- **Front matter, modeled on the Trap:** title page, copyright page, "Also by Raye Bellinger, MD" (the Trap list plus *The Comfort Trap*), then a one-page Contents with dot leaders and live page references.
+- **Back matter:** Appendices A–C, Notes and Sources, and a new About the Author. It reuses the Trap bio, with one added line about sitting across the desk from reps.
+- **Contents page numbers** are fields. They were checked against a LibreOffice render. Word on a machine with Georgia may shift a page or two, so select all and press F9 in Word before export.
 
 ## Structure
 
@@ -67,7 +82,7 @@
 4. **Subtitle** is unchanged. Consider saying eye care on the cover.
 5. **One open fact item:** femtosecond laser billing (Ch 12). It is still marked [VERIFY] in the text and listed at the top of the Notes.
 6. **Chapters 12–14 have not had a separate fact-check pass** (they were v5 Ch 16–18).
-7. **Front matter placeholders** (ISBN, copyright, AI disclosure) are still open.
+7. **Front matter placeholders** are still open: ISBN, AI disclosure, and the "Full Draft v6" line on the copyright page. The copyright, disclaimer and composites wording is adapted from the Trap; check the compliance sentence. No dedication page yet; add one if you want it. The About the Author line about reps is new; confirm it.
 8. **Not done:**
    - "See It Coming" is kept separate from the Orders; I did not merge them.
    - Chapter 13 is the longest at about 3,500 words, because it now holds the Builder and the Maybe.
